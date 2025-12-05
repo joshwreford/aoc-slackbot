@@ -6,7 +6,7 @@ authors = ["Lee Nugent <lee@leenug.com>"]
 
 [tool.poetry.dependencies]
 python = "^3.8"
-requests = "^2.25.0"
+requests = "^2.32.4"
 
 [tool.poetry.dev-dependencies]
 
